@@ -159,6 +159,9 @@ Pass only the options you want to change in `opts` (or `setup()`); everything el
   },
   -- Group loaded buffers before unloaded ones
   sort_buffers_by_loaded_status = false,
+  symbols = {
+    unsaved_indicator = " [+]",
+  },
   theme = {
     unloaded_buffer = "#404040",
     shortcut = "#CC7832",

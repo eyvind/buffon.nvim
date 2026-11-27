@@ -24,6 +24,9 @@ describe("config", function()
         "diffpanel_",
       },
       sort_buffers_by_loaded_status = false,
+      symbols = {
+        unsaved_indicator = "[+]",
+      },
       theme = {
         unloaded_buffer = "#404040",
         shortcut = "#CC7832",

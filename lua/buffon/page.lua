@@ -57,7 +57,7 @@ function Page:_get_modified(buffer)
 		and vim.api.nvim_buf_is_valid(buffer.id)
 		and vim.api.nvim_get_option_value("modified", { buf = buffer.id })
 	then
-		modified = " [+]"
+		modified = " " .. self.config.symbols.unsaved_indicator
 	end
 	return modified
 end

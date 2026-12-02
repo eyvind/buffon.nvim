@@ -66,7 +66,8 @@ end
 ---@return string
 function Page:_get_icon(filename)
   local icon, _ = devicons.get_icon(filename, filename:match("%.(%a+)$"), { default = true })
-  return icon
+  local padding = self.config.symbols.icon_padding
+  return icon .. padding
 end
 
 ---@param buffers table<BuffonBuffer>

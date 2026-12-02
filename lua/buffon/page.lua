@@ -132,7 +132,7 @@ function Page:render(active_buffer)
 			spaces = " "
 		end
 
-		local line = string.format("%s %s%s%s%s", shortcut, filename, spaces, icon, modified)
+		local line = string.format("%s %s%s%s %s", shortcut, filename, spaces, icon, modified)
 		table.insert(response.content, line)
 
 		-- highlights

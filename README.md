@@ -160,6 +160,7 @@ Pass only the options you want to change in `opts` (or `setup()`); everything el
   -- Group loaded buffers before unloaded ones
   sort_buffers_by_loaded_status = false,
   symbols = {
+    icon_padding = "",
     unsaved_indicator = " [+]",
   },
   theme = {

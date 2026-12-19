@@ -25,6 +25,7 @@ describe("config", function()
       },
       sort_buffers_by_loaded_status = false,
       symbols = {
+        icon_padding = "",
         unsaved_indicator = " [+]",
       },
       theme = {
